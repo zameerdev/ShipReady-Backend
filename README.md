@@ -1,1 +1,1 @@
-# ShipReady-Backend
+# ShipReady-Backend: Product research and discovery..
